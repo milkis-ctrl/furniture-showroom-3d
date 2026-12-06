@@ -68,8 +68,8 @@ export default function App() {
       <main id="top" className="product">
         <section className="stage" aria-label="3D-просмотр товара">
           <Viewer3D
-            objUrl="/models/chair.obj"
-            mtlUrl="/models/chair.mtl"
+            objUrl={`${import.meta.env.BASE_URL}models/chair.obj`}
+            mtlUrl={`${import.meta.env.BASE_URL}models/chair.mtl`}
             tintMaterial="upholstery"
             tintColor={swatch.hex}
             autoRotate={autoRotate}
